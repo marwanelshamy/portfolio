@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Marwan Mohamed Ahmed | Backend Engineer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- =========================================
+         Sticky Navigation
+    ========================================== -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="logo" aria-label="Go to top">
+                <span class="logo-mark">&lt;/&gt;</span>
+                <span class="logo-text">marwan<span>.dev</span></span>
+            </a>
+
+            <nav class="nav" aria-label="Primary">
+                <button
+                    class="nav-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                >
+                    <span class="nav-toggle-line"></span>
+                    <span class="nav-toggle-line"></span>
+                </button>
+
+                <ul class="nav-links">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#contact" class="nav-link nav-link--primary">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =========================================
+         Hero / Introduction
+    ========================================== -->
+    <main>
+        <section class="hero section" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <p class="hero-kicker">Backend-Focused Software Engineering Student</p>
+                    <h1 id="hero-title" >
+                        Hi, I’m <span>Marwan Mohamed Ahmed</span>.
+                    </h1>
+                    <p class="hero-subtitle">
+                        I design and build reliable backend systems with ASP.NET Core and SQL,
+                        focusing on clean architecture, data consistency, and scalability.
+                        Currently based in <strong>Cairo, Egypt</strong>.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-ghost">Let’s Talk</a>
+                    </div>
+
+                    <ul class="hero-meta">
+                        <li>
+                            <span class="meta-label">Location</span>
+                            <span class="meta-value">Cairo, Egypt</span>
+                        </li>
+                        <li>
+                            <span class="meta-label">Email</span>
+                            <a
+                                href="mailto:marawanelshamy8@gmail.com"
+                                class="meta-value link-inline"
+                            >
+                                marawanelshamy8@gmail.com
+                            </a>
+                        </li>
+                        <li>
+                            <span class="meta-label">LinkedIn</span>
+                            <a
+                                href="https://www.linkedin.com/in/marwanelshamyy"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="meta-value link-inline"
+                            >
+                                /marwanelshamyy
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <aside class="hero-aside reveal">
+                    <div class="hero-card">
+                        <!-- Replace placeholder with your own image if desired -->
+                        <div class="hero-avatar">
+                            <div class="hero-avatar-ring"></div>
+                            <div class="hero-avatar-inner">
+                                <span class="hero-avatar-initials">MM</span>
+                            </div>
+                        </div>
+
+                        <h2 class="hero-role">Backend & Database-Oriented</h2>
+                        <p class="hero-summary">
+                            Computer Science student specializing in Software Engineering,
+                            with strong interest in backend services, relational databases,
+                            and full-stack academic projects.
+                        </p>
+
+                        <div class="hero-tags">
+                            <span class="tag">ASP.NET Core</span>
+                            <span class="tag">C#</span>
+                            <span class="tag">SQL Server</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- =========================================
+             About
+        ========================================== -->
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container section-inner section-split">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Profile</p>
+                    <h2 id="about-title" class="section-title">About</h2>
+                </header>
+
+                <div class="section-content reveal">
+                    <p class="body-text">
+                        I am a Computer Science student at the
+                        <strong>Arab Academy for Science, Technology &amp; Maritime Transport</strong>
+                        (2023–2027), specializing in Software Engineering. I enjoy designing
+                        the backend layer of applications, modeling data, and implementing
+                        robust APIs that support real-world business workflows.
+                    </p>
+                    <p class="body-text">
+                        My academic work and projects span backend development with
+                        <strong>C# / ASP.NET Core</strong>, Java OOP systems, and SQL databases,
+                        as well as end‑to‑end web applications. I also have experience leading
+                        teams, coordinating delivery, and ensuring that both frontend and
+                        backend integrate cleanly.
+                    </p>
+
+                    <div class="about-grid">
+                        <div class="about-card">
+                            <h3 class="about-card-title">What I’m focusing on</h3>
+                            <ul class="list">
+                                <li>Backend development with ASP.NET Core</li>
+                                <li>Relational database design &amp; optimization</li>
+                                <li>Clean architecture &amp; maintainable codebases</li>
+                            </ul>
+                        </div>
+                        <div class="about-card">
+                            <h3 class="about-card-title">Currently exploring</h3>
+                            <ul class="list">
+                                <li>Scalable backend patterns &amp; microservices concepts</li>
+                                <li>Testing strategies and quality engineering</li>
+                                <li>Security fundamentals for web applications</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Skills
+        ========================================== -->
+        <section class="section" id="skills" aria-labelledby="skills-title">
+            <div class="container section-inner">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Capabilities</p>
+                    <h2 id="skills-title" class="section-title">Technical Skills</h2>
+                </header>
+
+                <div class="skills-grid reveal">
+                    <article class="card">
+                        <h3 class="card-title">Backend &amp; OOP</h3>
+                        <ul class="pill-list">
+                            <li class="pill">C#</li>
+                            <li class="pill">ASP.NET Core</li>
+                            <li class="pill">Java (OOP)</li>
+                            <li class="pill">PHP</li>
+                            <li class="pill">C / C++</li>
+                            <li class="pill">Dart</li>
+                            <li class="pill">Kotlin</li>
+                            <li class="pill">R</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card-title">Databases &amp; Data</h3>
+                        <ul class="pill-list">
+                            <li class="pill">SQL Server</li>
+                            <li class="pill">MySQL</li>
+                            <li class="pill">Relational modeling</li>
+                            <li class="pill">ERD design</li>
+                            <li class="pill">Advanced SQL queries</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card-title">Web &amp; Tools</h3>
+                        <ul class="pill-list">
+                            <li class="pill">HTML5</li>
+                            <li class="pill">CSS3</li>
+                            <li class="pill">JavaScript</li>
+                            <li class="pill">Git &amp; GitHub</li>
+                            <li class="pill">Apache</li>
+                            <li class="pill">Tomcat</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card-title">Languages</h3>
+                        <ul class="pill-list">
+                            <li class="pill">Arabic (Native)</li>
+                            <li class="pill">English (Very Good)</li>
+                            <li class="pill">German (Basic)</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Experience
+        ========================================== -->
+        <section class="section" id="experience" aria-labelledby="experience-title">
+            <div class="container section-inner">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Background</p>
+                    <h2 id="experience-title" class="section-title">Experience</h2>
+                </header>
+
+                <div class="timeline reveal">
+                    <article class="timeline-item card">
+                        <div class="timeline-meta">
+                            <h3 class="timeline-title">Team Leader – Web Programming Project</h3>
+                            <p class="timeline-organization">
+                                Arab Academy for Science, Technology &amp; Maritime Transport
+                            </p>
+                            <p class="timeline-period">2024 – 2025</p>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Led a team developing a fashion consultancy web application.</li>
+                            <li>Managed task distribution, progress tracking, and deadlines.</li>
+                            <li>Coordinated frontend and backend integration for a multi‑page site.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Team Leadership</span>
+                            <span class="tag">Full-Stack Web</span>
+                            <span class="tag">Requirements Coordination</span>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item card">
+                        <div class="timeline-meta">
+                            <h3 class="timeline-title">Banque Misr – Internship</h3>
+                            <p class="timeline-organization">Banque Misr</p>
+                            <p class="timeline-period">2025</p>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Completed a structured internship program at Banque Misr.</li>
+                            <li>Gained exposure to professional software and banking environments.</li>
+                            <li>Developed a stronger understanding of practical systems and workflows.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Banking</span>
+                            <span class="tag">Professional Environment</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Education
+        ========================================== -->
+        <section class="section" id="education" aria-labelledby="education-title">
+            <div class="container section-inner section-split">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Academics</p>
+                    <h2 id="education-title" class="section-title">Education</h2>
+                </header>
+
+                <div class="section-content reveal">
+                    <article class="card education-card">
+                        <div class="education-main">
+                            <h3 class="card-title">
+                                B.S. in Computer Science
+                            </h3>
+                            <p class="education-institution">
+                                Arab Academy for Science, Technology &amp; Maritime Transport
+                            </p>
+                            <p class="education-period">2023 – 2027</p>
+                        </div>
+                        <div class="education-body">
+                            <h4 class="education-subtitle">Relevant Coursework</h4>
+                            <ul class="list list--two-column">
+                                <li>Software Engineering</li>
+                                <li>Data Structures &amp; Algorithms</li>
+                                <li>Advanced Programming</li>
+                                <li>Cyber Security</li>
+                                <li>Operating Systems</li>
+                                <li>Web Development</li>
+                                <li>Software Requirements Engineering</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Projects
+        ========================================== -->
+        <section class="section" id="projects" aria-labelledby="projects-title">
+            <div class="container section-inner">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Selected Work</p>
+                    <h2 id="projects-title" class="section-title">Projects</h2>
+                    <p class="section-description">
+                        A sample of academic and personal projects that highlight my
+                        backend thinking, database design, and problem‑solving skills.
+                    </p>
+                </header>
+
+                <div class="projects-grid reveal">
+                    <article class="card project-card">
+                        <div class="project-header">
+                            <h3 class="card-title">Football Academy Management Database System</h3>
+                            <p class="project-type">Database Design &amp; SQL</p>
+                        </div>
+                        <p class="project-summary">
+                            Designed a normalized relational database to manage players, coaches,
+                            matches, and attendance tracking for a football academy, with a focus
+                            on data integrity and query performance.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Built a complete ERD and implemented advanced SQL queries.</li>
+                            <li>Handled player registrations, coaching assignments, and match data.</li>
+                            <li>Implemented attendance tracking and structured reporting queries.</li>
+                        </ul>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag">SQL Server / MySQL</span>
+                                <span class="tag">Database Design</span>
+                                <span class="tag">ERD</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="project-header">
+                            <h3 class="card-title">PC Store Management System (Java OOP)</h3>
+                            <p class="project-type">Object-Oriented Application</p>
+                        </div>
+                        <p class="project-summary">
+                            A complete object‑oriented simulation of a PC store, modeling
+                            products, orders, discounts, and reward points using core OOP
+                            principles in Java.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Applied inheritance, polymorphism, and abstraction for store entities.</li>
+                            <li>Implemented order processing with discount rules.</li>
+                            <li>Designed a reward points system tied to purchasing behavior.</li>
+                        </ul>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">OOP</span>
+                                <span class="tag">Business Logic</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="project-header">
+                            <h3 class="card-title">Labsni – Fashion Consultancy Web Platform</h3>
+                            <p class="project-type">Full-Stack Academic Project</p>
+                        </div>
+                        <p class="project-summary">
+                            Multi‑page fashion consultancy website enabling instructor‑based
+                            outfit recommendations, with a clean UI and responsive layout.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Structured the website into clear, navigable sections and pages.</li>
+                            <li>Collaborated on frontend and backend integration.</li>
+                            <li>Focused on responsive design and user experience.</li>
+                        </ul>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag">HTML / CSS / JS</span>
+                                <span class="tag">Team Project</span>
+                                <span class="tag">UX</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="project-header">
+                            <h3 class="card-title">Escape Room Game (Cybersecurity Theme)</h3>
+                            <p class="project-type">Problem Solving &amp; Security</p>
+                        </div>
+                        <p class="project-summary">
+                            Level‑based escape room game themed around cybersecurity, featuring
+                            progressive message decryption challenges and increasing difficulty.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Designed challenge sequences based on basic security concepts.</li>
+                            <li>Implemented level progression and difficulty scaling.</li>
+                            <li>Focused on puzzle design and user engagement.</li>
+                        </ul>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag">Game Logic</span>
+                                <span class="tag">Cyber Security</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Certifications
+        ========================================== -->
+        <section class="section" aria-labelledby="certifications-title">
+            <div class="container section-inner section-split">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Credentials</p>
+                    <h2 id="certifications-title" class="section-title">Certifications</h2>
+                </header>
+
+                <div class="section-content reveal">
+                    <div class="cert-grid">
+                        <article class="card">
+                            <h3 class="card-title">Banque Misr Internship (2025)</h3>
+                            <p class="body-text">
+                                Recognized internship experience at Banque Misr, gaining exposure
+                                to structured workflows and professional environments.
+                            </p>
+                        </article>
+
+                        <article class="card">
+                            <h3 class="card-title">Sprints – Introduction to software Testing</h3>
+                            <p class="body-text">
+                                Training focused on the foundations of software testing and quality
+                                engineering practices.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             Contact
+        ========================================== -->
+        <section class="section" id="contact" aria-labelledby="contact-title">
+            <div class="container section-inner section-split contact-section">
+                <header class="section-header reveal">
+                    <p class="section-kicker">Get in touch</p>
+                    <h2 id="contact-title" class="section-title">Let’s build something</h2>
+                    <p class="section-description">
+                        Whether you’re interested in backend development, database‑driven
+                        applications, or full‑stack academic collaborations, feel free to reach
+                        out. I’m open to internships, junior roles, and impactful projects.
+                    </p>
+                </header>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <div class="contact-card card">
+                            <h3 class="card-title">Direct contact</h3>
+                            <ul class="contact-list">
+                                <li>
+                                    <span class="contact-label">Email</span>
+                                    <a
+                                        href="mailto:marawanelshamy8@gmail.com"
+                                        class="contact-value link-inline"
+                                    >
+                                        marawanelshamy8@gmail.com
+                                    </a>
+                                </li>
+                                <li>
+                                    <span class="contact-label">Phone</span>
+                                    <a
+                                        href="tel:+201095928852"
+                                        class="contact-value link-inline"
+                                    >
+                                        +20 109 592 8852
+                                    </a>
+                                </li>
+                                <li>
+                                    <span class="contact-label">LinkedIn</span>
+                                    <a
+                                        href="https://www.linkedin.com/in/marwanelshamyy"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="contact-value link-inline"
+                                    >
+                                        linkedin.com/in/marwanelshamyy
+                                    </a>
+                                </li>
+                                <li>
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Cairo, Egypt</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper reveal">
+                        <form class="contact-form card" id="contact-form" novalidate>
+                            <h3 class="card-title">Send a message</h3>
+
+                            <!--
+                              Frontend validation is handled by script.js.
+                              Error messages are rendered into .form-field-error elements.
+                            -->
+                            <div class="form-grid">
+                                <div class="form-field">
+                                    <label for="name">Name</label>
+                                    <input
+                                        type="text"
+                                        id="name"
+                                        name="name"
+                                        autocomplete="name"
+                                        placeholder="Your full name"
+                                        required
+                                    />
+                                    <p class="form-field-error" data-error-for="name"></p>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="email">Email</label>
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        autocomplete="email"
+                                        placeholder="you@example.com"
+                                        required
+                                    />
+                                    <p class="form-field-error" data-error-for="email"></p>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="subject">Subject</label>
+                                    <input
+                                        type="text"
+                                        id="subject"
+                                        name="subject"
+                                        placeholder="What would you like to discuss?"
+                                        required
+                                    />
+                                    <p class="form-field-error" data-error-for="subject"></p>
+                                </div>
+
+                                <div class="form-field form-field--full">
+                                    <label for="message">Message</label>
+                                    <textarea
+                                        id="message"
+                                        name="message"
+                                        rows="4"
+                                        placeholder="Share a bit about your opportunity or project."
+                                        required
+                                    ></textarea>
+                                    <p class="form-field-error" data-error-for="message"></p>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">
+                                Send message
+                            </button>
+
+                            <p class="form-status" id="form-status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================
+         Footer
+    ========================================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-text">
+                &copy; <span id="year"></span> Marwan Mohamed Ahmed. All rights reserved.
+            </p>
+            <p class="footer-text footer-text--muted">
+                Backend-focused Computer Science student | ASP.NET Core &amp; SQL.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Main script -->
+<script src="script.js"></script>
+</body>
+</html>
